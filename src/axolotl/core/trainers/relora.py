@@ -7,6 +7,7 @@ from axolotl.core.trainers.base import AxolotlTrainer
 from axolotl.monkeypatch.relora import ReLoRAScheduler
 
 
+# pylint: disable=too-many-ancestors
 class ReLoRATrainer(AxolotlTrainer):
     """Trainer subclass that uses the `OneCycleLR` scheduler"""
 
